@@ -5,7 +5,7 @@ Two small AWS setups, deployed with OpenTofu (Terraform works too), and a plain 
 - **Lambda function URL with response streaming.** The handler sends one `text/event-stream` event per second, and the browser reads it with `EventSource`.
 - **AppSync Events API.** The page subscribes to a channel over a WebSocket and publishes a message to it over HTTP.
 
-AppSync Events uses WebSocket, not SSE. The page shows both side by side so you can compare them.
+This is the lab for the post [Can You Do Server-Sent Events with AWS Lambda and AppSync?](https://datmt.com/cloud-computing/server-sent-events-aws-lambda-vs-appsync-events/). AppSync Events uses WebSocket, not SSE. The page shows both side by side so you can compare them.
 
 ## Layout
 

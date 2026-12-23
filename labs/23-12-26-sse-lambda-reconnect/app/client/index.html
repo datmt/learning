@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>SSE reconnect</title>
+<style>body{font:15px system-ui;margin:24px;max-width:980px}pre{background:#0b1020;color:#cfe;padding:10px;border-radius:6px;min-height:200px;white-space:pre-wrap}</style>
+<h1>SSE reconnect test</h1>
+<p>The function is cut by its timeout every few seconds. <code>EventSource</code> reconnects by itself.</p>
+<pre id="log">waiting…</pre>
+<pre id="summary"></pre>
+<script>
+const out = document.getElementById('log'), sum = document.getElementById('summary');
+const t = () => new Date().toISOString().slice(11, 23);
+const log = (m) => { if (out.textContent === 'waiting…') out.textContent = ''; out.textContent += `[page ${t()}] ${m}\n`; };
+const ids = []; let opens = 0;
+fetch('config.json').then((r) => r.json()).then((c) => {
+  const es = new EventSource(c.lambdaUrl);
+  es.onopen = () => log(`connection #${++opens} open`);
+  es.addEventListener('tick', (e) => {
+    const n = JSON.parse(e.data).n; ids.push(n); log(`tick ${e.lastEventId}`);
+    const missing = [], dups = ids.length - new Set(ids).size;
+    for (let i = ids[0]; i <= ids[ids.length - 1]; i++) if (!ids.includes(i)) missing.push(i);
+    sum.textContent = `connections: ${opens}  events: ${ids.length}  first: ${ids[0]}  last: ${ids[ids.length - 1]}  missing: ${missing.length}  duplicates: ${dups}`;
+  });
+  es.onerror = () => log(`error, readyState=${es.readyState} (0 = reconnecting)`);
+}).catch((e) => log('config error ' + e));
+</script>
