@@ -1,0 +1,46 @@
+{
+ "100": {
+  "n_chunks": 3305,
+  "tokens_median": 155,
+  "tokens_p95": 385,
+  "tokens_max": 1844,
+  "chunks_over_2048_tokens": 0,
+  "chunks_over_8192_tokens": 0,
+  "tokens_per_word_overall": 2.21,
+  "max_words_in_a_chunk": 100,
+  "tokens_per_word_worst_chunk": 18.63
+ },
+ "250": {
+  "n_chunks": 1314,
+  "tokens_median": 411,
+  "tokens_p95": 942,
+  "tokens_max": 4309,
+  "chunks_over_2048_tokens": 8,
+  "chunks_over_8192_tokens": 0,
+  "tokens_per_word_overall": 2.17,
+  "max_words_in_a_chunk": 250,
+  "tokens_per_word_worst_chunk": 17.31
+ },
+ "500": {
+  "n_chunks": 716,
+  "tokens_median": 780,
+  "tokens_p95": 1632,
+  "tokens_max": 7394,
+  "chunks_over_2048_tokens": 15,
+  "chunks_over_8192_tokens": 0,
+  "tokens_per_word_overall": 2.16,
+  "max_words_in_a_chunk": 500,
+  "tokens_per_word_worst_chunk": 14.92
+ },
+ "1000": {
+  "n_chunks": 438,
+  "tokens_median": 1246,
+  "tokens_p95": 2958,
+  "tokens_max": 9965,
+  "chunks_over_2048_tokens": 72,
+  "chunks_over_8192_tokens": 3,
+  "tokens_per_word_overall": 2.16,
+  "max_words_in_a_chunk": 1000,
+  "tokens_per_word_worst_chunk": 11.74
+ }
+}

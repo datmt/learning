@@ -1,0 +1,65 @@
+{
+ "n_answerable": 20,
+ "n_unanswerable": 8,
+ "gate_tau_frozen_from_main_tune_half": 0.3,
+ "configs": {
+  "g0_no_rag": {
+   "correct_string_match": 10,
+   "correct_after_review": 11,
+   "said_idk_on_answerable": 0,
+   "unanswerable_idk_start": 0,
+   "unanswerable_answered_anyway": 8
+  },
+  "g1_dense5_plain": {
+   "correct_string_match": 19,
+   "correct_after_review": 20,
+   "said_idk_on_answerable": 0,
+   "unanswerable_idk_start": 0,
+   "unanswerable_answered_anyway": 3,
+   "retrieval_hit": 20
+  },
+  "g2_dense5_strict": {
+   "correct_string_match": 14,
+   "correct_after_review": 14,
+   "said_idk_on_answerable": 6,
+   "unanswerable_idk_start": 8,
+   "unanswerable_answered_anyway": 0,
+   "retrieval_hit": 20
+  },
+  "g4_rerank5_plain": {
+   "correct_string_match": 20,
+   "correct_after_review": 20,
+   "said_idk_on_answerable": 0,
+   "unanswerable_idk_start": 0,
+   "unanswerable_answered_anyway": 5,
+   "retrieval_hit": 20
+  },
+  "g5_dense5_soft": {
+   "correct_string_match": 20,
+   "correct_after_review": 19,
+   "said_idk_on_answerable": 1,
+   "unanswerable_idk_start": 8,
+   "unanswerable_answered_anyway": 0,
+   "retrieval_hit": 20
+  }
+ },
+ "gate_on_g4": {
+  "answerable_gated_away": 0,
+  "unanswerable_gated": 6,
+  "unanswerable_answered_anyway_after_gate": 1
+ },
+ "rerank_top1": {
+  "answerable_min": 0.9881,
+  "unanswerable_max": 0.9838,
+  "unanswerable_scores": {
+   "1020": 0.0021,
+   "1021": 0.9838,
+   "1022": 0.9591,
+   "1023": 0.0156,
+   "1024": 0.0334,
+   "1025": 0.2078,
+   "1026": 0.002,
+   "1027": 0.2282
+  }
+ }
+}

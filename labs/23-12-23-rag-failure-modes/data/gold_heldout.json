@@ -1,0 +1,258 @@
+[
+ {
+  "type": "A",
+  "question": "What GLIBC version error occurs when mounting the docker binary from the host into a Jenkins container?",
+  "facts": [
+   "GLIBC_2.32"
+  ],
+  "doc": "devops/how-to-add-docker-client-to-jenkins.md",
+  "id": 1000,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What is the sequential scan time in PostgreSQL for a 500,000 row table lookup without an index?",
+  "facts": [
+   "15.957 ms"
+  ],
+  "doc": "databases/relational-databases/eval-sql-indexing-v5.md",
+  "id": 1001,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What method do you call on a WatchKey in Java NIO2 to reset it so it can receive further watch events?",
+  "facts": [
+   "key.reset()"
+  ],
+  "doc": "backend/java/how-to-watch-file-changes-with-java-nio2.md",
+  "id": 1002,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "In the Java Adapter design pattern example, what is the name of the adapter class that allows a TypeC charger to work with an iPhone?",
+  "facts": [
+   "LightningTypeCChargerAdapter"
+  ],
+  "doc": "backend/java/adapter-design-pattern-tutorial-in-java.md",
+  "id": 1003,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What Mapper Type must be selected in Keycloak to extract a claim value from a user attribute?",
+  "facts": [
+   "User Attribute"
+  ],
+  "doc": "backend/how-to-add-custom-claims-from-user-attributes-in-keycloak.md",
+  "id": 1004,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What Docker image does wg-easy use for WireGuard?",
+  "facts": [
+   "ghcr.io/wg-easy/wg-easy"
+  ],
+  "doc": "network/setup-your-own-vpn-with-wireguard-caddy.md",
+  "id": 1005,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What audio bitrate does the FFMPEG join video with audio example set using the -b:a flag?",
+  "facts": [
+   "192k"
+  ],
+  "doc": "backend/java/using-ffmpeg-in-java-cheat-sheet.md",
+  "id": 1006,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What exception does Spring RestTemplate throw when only connection timeout is set but read timeout is not?",
+  "facts": [
+   "SocketTimeoutException"
+  ],
+  "doc": "backend/java/correct-way-to-set-timeout-in-resttemplate.md",
+  "id": 1007,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What annotation is used in Quarkus EJB to mark a method as an event observer?",
+  "facts": [
+   "@Observes"
+  ],
+  "doc": "backend/java/javaee/events-in-ejb-tutorial-with-quarkus.md",
+  "id": 1008,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What VIM colorscheme is recommended in the Kubernetes terminal setup guide?",
+  "facts": [
+   "colorscheme desert"
+  ],
+  "doc": "devops/basic-setups-for-working-with-kubernetes.md",
+  "id": 1009,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What is the default login email for pgAdmin when set up with the standard docker-compose configuration?",
+  "facts": [
+   "root@local.com"
+  ],
+  "doc": "databases/sql/setup-postgresql-and-pgadmin.md",
+  "id": 1010,
+  "n_docs_with_fact": 2
+ },
+ {
+  "type": "A",
+  "question": "What Java class allows child threads to inherit values from their parent thread's ThreadLocal?",
+  "facts": [
+   "InheritableThreadLocal"
+  ],
+  "doc": "backend/java/java-concurrency-threadlocal-tutorial.md",
+  "id": 1011,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What Java version is required to run the ForkJoinPool demo code?",
+  "facts": [
+   "Java 21 LTS"
+  ],
+  "doc": "fffd/sss.md",
+  "id": 1012,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What Python function returns the byte size of a list object?",
+  "facts": [
+   "sys.getsizeof"
+  ],
+  "doc": "python/data-structures-and-algorithms/python-lists-dynamic-array-growth-insert-vs-append.md",
+  "id": 1013,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What command installs kdotool on Arch Linux?",
+  "facts": [
+   "yay -S kdotool"
+  ],
+  "doc": "linux/create-hotkeys-for-applications-on-kde-wayland-with-kdotool.md",
+  "id": 1014,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What version of JavaFX SDK is required for the JavaFX starter project?",
+  "facts": [
+   "JavaFX SDK 11"
+  ],
+  "doc": "backend/java/javafx-starter-project-quickly-create-and-run.md",
+  "id": 1015,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What Java method detects deadlocked threads by walking the lock-ownership graph?",
+  "facts": [
+   "ThreadMXBean.findDeadlockedThreads()"
+  ],
+  "doc": "backend/java/java-concurrency-deadlock.md",
+  "id": 1016,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What is the maximum request size limit for data passed across transitions in AWS Step Functions?",
+  "facts": [
+   "256KB"
+  ],
+  "doc": "cloud-computing/aws-step-functions-overview.md",
+  "id": 1017,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "How many times faster is deque.popleft() compared to list.pop(0) when removing 20000 items from the front in Python?",
+  "facts": [
+   "21x"
+  ],
+  "doc": "python/data-structures-and-algorithms/python-stacks-queues-balanced-brackets-deque-vs-list.md",
+  "id": 1018,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "A",
+  "question": "What git command changes the remote URL to SSH format for pushing to GitHub?",
+  "facts": [
+   "git remote set-url origin"
+  ],
+  "doc": "software-development/git/fixed-cannot-push-to-github-from-the-command-line.md",
+  "id": 1019,
+  "n_docs_with_fact": 1
+ },
+ {
+  "type": "D",
+  "question": "How do I configure @Retryable with exponential backoff in Spring Retry?",
+  "facts": [],
+  "doc": null,
+  "id": 1020
+ },
+ {
+  "type": "D",
+  "question": "How do I set up Okta as the OIDC provider for a Spring Boot resource server?",
+  "facts": [],
+  "doc": null,
+  "id": 1021
+ },
+ {
+  "type": "D",
+  "question": "How do I configure a dead letter exchange in RabbitMQ?",
+  "facts": [],
+  "doc": null,
+  "id": 1022
+ },
+ {
+  "type": "D",
+  "question": "How do I use ArgoCD sync waves to order Kubernetes deployments?",
+  "facts": [],
+  "doc": null,
+  "id": 1023
+ },
+ {
+  "type": "D",
+  "question": "How do I write an Ansible playbook with handlers to restart Nginx?",
+  "facts": [],
+  "doc": null,
+  "id": 1024
+ },
+ {
+  "type": "D",
+  "question": "How do I configure the RabbitMQ Shovel plugin to move messages between brokers?",
+  "facts": [],
+  "doc": null,
+  "id": 1025
+ },
+ {
+  "type": "D",
+  "question": "How do I schedule a HashiCorp Nomad batch job?",
+  "facts": [],
+  "doc": null,
+  "id": 1026
+ },
+ {
+  "type": "D",
+  "question": "How do I read from a Redis Stream with XREADGROUP?",
+  "facts": [],
+  "doc": null,
+  "id": 1027
+ }
+]

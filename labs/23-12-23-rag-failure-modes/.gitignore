@@ -1,0 +1,8 @@
+__pycache__/
+*.pid
+logs/
+models/
+corpus.jsonl
+retrieval_results.json
+generation_results*.json
+heldout_results.json

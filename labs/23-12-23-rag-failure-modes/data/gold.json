@@ -1,0 +1,792 @@
+[
+ {
+  "type": "A",
+  "question": "What annotation attribute do you use in Quarkus @ConfigProperty to set a default fallback value?",
+  "facts": [
+   "defaultValue"
+  ],
+  "doc": "backend/java/javaee/quarkus/setting-and-getting-custom-properties-in-quarkus.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 2,
+  "split": "tune",
+  "id": 0
+ },
+ {
+  "type": "A",
+  "question": "In Spring Boot security config, which filter should the CORS filter be added before using addFilterBefore?",
+  "facts": [
+   "BearerTokenAuthenticationFilter"
+  ],
+  "doc": "backend/java/spring/add-cors-configure-for-spring-boot-app.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 3,
+  "split": "test",
+  "id": 1
+ },
+ {
+  "type": "A",
+  "question": "What Docker image name and tag should I use to run a container that simulates long delay API calls?",
+  "facts": [
+   "codingpuss/long-api:0.0.1"
+  ],
+  "doc": "backend/docker-image-to-simulate-long-delay-api-calls.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 2
+ },
+ {
+  "type": "A",
+  "question": "What property in .testcontainers.properties specifies the remote Docker host address for TestContainers?",
+  "facts": [
+   "docker.host"
+  ],
+  "doc": "backend/configure-testcontainers-to-use-remote-docker-hosts.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 3
+ },
+ {
+  "type": "A",
+  "question": "What Jackson module do you need to add to fix LocalDateTime serialization with Spring Boot Redis cache?",
+  "facts": [
+   "jackson-datatype-jsr310"
+  ],
+  "doc": "backend/fix-localdatetime-serialization-with-redis-spring-boot-cache.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 4
+ },
+ {
+  "type": "A",
+  "question": "What Docker image tag is used for MailHog in docker-compose?",
+  "facts": [
+   "mailhog/mailhog:v1.0.1"
+  ],
+  "doc": "backend/java/spring/test-email-sending-with-mailhog-in-spring.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 5
+ },
+ {
+  "type": "A",
+  "question": "What Access-Control-Max-Age value is set in the HAProxy cors_backend for preflight requests?",
+  "facts": [
+   "31536000"
+  ],
+  "doc": "backend/configure-haproxy-to-accept-preflight-requests.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 6
+ },
+ {
+  "type": "A",
+  "question": "What MongoDB image version is used in the docker-compose.yaml for local development?",
+  "facts": [
+   "mongo:5.0"
+  ],
+  "doc": "backend/setup-mongodb-haproxy-for-local-development.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 2,
+  "split": "tune",
+  "id": 7
+ },
+ {
+  "type": "A",
+  "question": "What openvpn3 command lists all VPN configurations with their names and paths?",
+  "facts": [
+   "openvpn3 configs-list --verbose"
+  ],
+  "doc": "backend/setup-and-connect-to-vpn-using-openvpn-client-on-ubuntu.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 8
+ },
+ {
+  "type": "A",
+  "question": "What is the result of fib(30) computed with Python dynamic programming?",
+  "facts": [
+   "832040"
+  ],
+  "doc": "python/data-structures-and-algorithms/python-dynamic-programming-fibonacci-knapsack.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 2,
+  "split": "test",
+  "id": 9
+ },
+ {
+  "type": "A",
+  "question": "What value should be passed to the 'using' parameter of @JsonDeserialize on concrete implementations of an interface that has a custom deserializer in Spring Boot to avoid an infinite loop?",
+  "facts": [
+   "JsonDeserializer.None.class"
+  ],
+  "doc": "backend/java/using-interface-in-spring-boot-requestbody.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 10
+ },
+ {
+  "type": "A",
+  "question": "What Keycloak JVM option enables the token_exchange feature for user impersonation?",
+  "facts": [
+   "-Dkeycloak.profile.feature.token_exchange=enabled"
+  ],
+  "doc": "backend/java/get-keycloak-access-token-without-password.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 11
+ },
+ {
+  "type": "A",
+  "question": "What property do you set in ActiveMQ to ensure a group of JMS messages is consumed by only one consumer?",
+  "facts": [
+   "JMSXGroupID"
+  ],
+  "doc": "backend/activemq-multiple-consumers-with-spring-jms.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 12
+ },
+ {
+  "type": "A",
+  "question": "What Docker image version is used for Keycloak in the docker-compose setup for Spring Boot integration?",
+  "facts": [
+   "jboss/keycloak:15.0.2"
+  ],
+  "doc": "backend/integrate-keycloak-with-spring-boot-step-by-step.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 13
+ },
+ {
+  "type": "A",
+  "question": "What version of hibernate-core is used in the Maven dependency for a standalone Hibernate app with MariaDB?",
+  "facts": [
+   "5.5.7.Final"
+  ],
+  "doc": "backend/java/using-hibernate-in-standalone-app-without-spring-using-mariadb.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 14
+ },
+ {
+  "type": "A",
+  "question": "What percentage of physical RAM does the JVM use as max heap by default in JDK 21 when no -Xmx flag is set?",
+  "facts": [
+   "25% of physical RAM"
+  ],
+  "doc": "backend/java/system-jvm-baseline-monitoring.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 15
+ },
+ {
+  "type": "A",
+  "question": "What option must be passed to MongoDB's update function to update multiple documents?",
+  "facts": [
+   "{multi: true}"
+  ],
+  "doc": "databases/nosql-databases/mongodb-basic-crud-cheat-sheet.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 16
+ },
+ {
+  "type": "A",
+  "question": "What is the default password for the Solr admin user created by the security.json BasicAuthPlugin setup?",
+  "facts": [
+   "SolrRocks"
+  ],
+  "doc": "backend/top-useful-copy-paste-commands-for-solr.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 17
+ },
+ {
+  "type": "A",
+  "question": "What Maven command clears Liquibase checksums?",
+  "facts": [
+   "mvn liquibase:clearCheckSums"
+  ],
+  "doc": "backend/java/clear-liquibase-checksum-on-upgrade.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 18
+ },
+ {
+  "type": "A",
+  "question": "What is the default algorithm used when generating a key in the SimulatedHSM class?",
+  "facts": [
+   "RSA-2048"
+  ],
+  "doc": "backend/security/hardware-security-module-hsm.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 19
+ },
+ {
+  "type": "A",
+  "question": "What environment variable points to the Oh My Posh themes folder in PowerShell?",
+  "facts": [
+   "$env:POSH_THEMES_PATH"
+  ],
+  "doc": "general-tips/my-perfect-oh-my-posh-replacement-for-oh-my-zsh.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 20
+ },
+ {
+  "type": "A",
+  "question": "What Flyway Maven dependency is required for MySQL/MariaDB support in Spring Boot?",
+  "facts": [
+   "flyway-mysql"
+  ],
+  "doc": "backend/java/spring/flyway-spring-boot-integration-guide.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 21
+ },
+ {
+  "type": "A",
+  "question": "What method must you override in AbstractMongoClientConfiguration to enable auto index creation in Spring Data MongoDB?",
+  "facts": [
+   "autoIndexCreation()"
+  ],
+  "doc": "backend/java/how-to-enable-spring-data-mongodb-auto-index-creation.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 22
+ },
+ {
+  "type": "A",
+  "question": "What file do you edit in PowerShell to create custom git aliases on Windows?",
+  "facts": [
+   "$PSHOME\\Profile.ps1"
+  ],
+  "doc": "backend/create-git-aliases-on-powershell-7.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 23
+ },
+ {
+  "type": "A",
+  "question": "What command do you run in a terminal to find a window's WM_CLASS on Linux?",
+  "facts": [
+   "xprop WM_CLASS"
+  ],
+  "doc": "linux/using-autokey-to-create-shortcut-switching-applications-on-linux.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 24
+ },
+ {
+  "type": "A",
+  "question": "What PowerShell operator is used for case-sensitive string comparison?",
+  "facts": [
+   "-ceq"
+  ],
+  "doc": "devops/windows-powershell-cheat-sheet.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 25
+ },
+ {
+  "type": "A",
+  "question": "How many seconds of inactivity before a thread in a Java newCachedThreadPool is terminated?",
+  "facts": [
+   "60 seconds"
+  ],
+  "doc": "backend/java/java-concurrency-04-executorservice.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 3,
+  "split": "test",
+  "id": 26
+ },
+ {
+  "type": "A",
+  "question": "What is the recommended nonce size in bits for AES-GCM?",
+  "facts": [
+   "96-bit nonce"
+  ],
+  "doc": "backend/security/authenticated-encryption-aes-gcm-in-practice.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 27
+ },
+ {
+  "type": "A",
+  "question": "What network plugin is used when setting up a Kubernetes cluster with kubeadm on Ubuntu?",
+  "facts": [
+   "weave"
+  ],
+  "doc": "linux/install-kubernetes-cluster-with-kubeadm-on-ubuntu-step-by-step.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 28
+ },
+ {
+  "type": "A",
+  "question": "What phrase can you prepend to a git commit message to skip the LLM-generated commit message when using Groq auto-commit?",
+  "facts": [
+   "skip llm"
+  ],
+  "doc": "backend/using-ai-to-generate-git-commit-message-for-free.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 29
+ },
+ {
+  "type": "A",
+  "question": "What command loads environment variables from a file and then runs a Spring Boot app with Maven on Linux?",
+  "facts": [
+   "set -a; . ./src/main/resources/deployment/local.env; set +a; mvn spring-boot:run"
+  ],
+  "doc": "backend/java/run-mvn-spring-bootrun-with-environment-variables.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 30
+ },
+ {
+  "type": "A",
+  "question": "What is the GitHub webhook URL path that Jenkins uses to receive push events?",
+  "facts": [
+   "/github-webhook/"
+  ],
+  "doc": "devops/create-a-jenkins-pipeline-to-deploy-the-angular-app.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 31
+ },
+ {
+  "type": "A",
+  "question": "What is the Microsoft Translator language code for Chinese Simplified?",
+  "facts": [
+   "zh-Hans"
+  ],
+  "doc": "frontend/microsoft-translation-languages-as-select-box.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 32
+ },
+ {
+  "type": "A",
+  "question": "How many entries did Java HashMap end up with when 4 threads each put 500 distinct keys concurrently?",
+  "facts": [
+   "1789"
+  ],
+  "doc": "backend/java/java-hashmap-vs-concurrenthashmap.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 33
+ },
+ {
+  "type": "A",
+  "question": "What git command pushes all tags to a remote repository?",
+  "facts": [
+   "git push --tags"
+  ],
+  "doc": "software-development/git/git-tags-cheatsheet.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 34
+ },
+ {
+  "type": "A",
+  "question": "What is the default password for the JDK keystore when using keytool?",
+  "facts": [
+   "changeit"
+  ],
+  "doc": "backend/java/introduction-to-the-keytool-utility-in-java.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 35
+ },
+ {
+  "type": "A",
+  "question": "What apt command removes packages that are no longer required as dependencies on Ubuntu?",
+  "facts": [
+   "sudo apt autoremove"
+  ],
+  "doc": "linux/ubuntu-package-management-cheat-sheet.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 36
+ },
+ {
+  "type": "B",
+  "question": "pacman says 'error: GPGME error: No data' and 'failed to synchronize all databases'. How do I fix it?",
+  "facts": [
+   "pacman-key --init"
+  ],
+  "doc": "linux/fix-error-gpgme-error-no-data.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 37
+ },
+ {
+  "type": "B",
+  "question": "I get 403 Forbidden when my Keycloak service account client creates users. Which role is missing?",
+  "facts": [
+   "user-management"
+  ],
+  "doc": "backend/fix-403-forbidden-when-creating-users-in-keycloak.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 38
+ },
+ {
+  "type": "B",
+  "question": "OpenVPN fails with 'option_error: sorry, unsupported options present in configuration'. Which option was the culprit?",
+  "facts": [
+   "ncp-disabled"
+  ],
+  "doc": "backend/how-to-fix-openvpn-unsupported-options.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 39
+ },
+ {
+  "type": "B",
+  "question": "My Angular app returns 404 on page reload behind Nginx. Which location block fixes it?",
+  "facts": [
+   "try_files $uri $uri/ /index.html"
+  ],
+  "doc": "backend/fix-angular-404-on-reload-nginx.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 3,
+  "split": "tune",
+  "id": 40
+ },
+ {
+  "type": "B",
+  "question": "OBS Display Capture shows only part of my high resolution screen. How do I fix it?",
+  "facts": [
+   "Fit To screen"
+  ],
+  "doc": "linux/fix-obs-only-show-portion-of-the-screen.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 41
+ },
+ {
+  "type": "B",
+  "question": "I get 'exec format error' running a Docker image built for ARM on an Intel machine. Which image registers the QEMU emulators?",
+  "facts": [
+   "tonistiigi/binfmt"
+  ],
+  "doc": "backend/fixing-exec-format-error-when-building-arm-docker-images-on-intel-jenkins.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 2,
+  "split": "tune",
+  "id": 42
+ },
+ {
+  "type": "B",
+  "question": "What does the CONNECT_VALUE_CONVERTER setting use in the Kafka cluster docker compose setup?",
+  "facts": [
+   "org.apache.kafka.connect.json.JsonConverter"
+  ],
+  "doc": "backend/create-a-kafka-cluster-with-docker.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 43
+ },
+ {
+  "type": "B",
+  "question": "Where does clm-serve download its checkpoint to on first start?",
+  "facts": [
+   "~/.cache/clm/CLM_v0.1-8B.pt"
+  ],
+  "doc": "programming/benchmark/clm-8b-system-one-benchmark.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 44
+ },
+ {
+  "type": "B",
+  "question": "What is the CORS_ALLOWED_ORIGINS default in the Spring Boot CORS configuration?",
+  "facts": [
+   "localhost:5173"
+  ],
+  "doc": "backend/java/spring/add-cors-configure-for-spring-boot-app.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "test",
+  "id": 45
+ },
+ {
+  "type": "B",
+  "question": "In the OAuth introspection demo, why is the tok_stranger token rejected?",
+  "facts": [
+   "sub/client_id not authorized for this client"
+  ],
+  "doc": "backend/security/oauth-2-0-extensibility-model-token.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 46
+ },
+ {
+  "type": "B",
+  "question": "What is spring.cloud.config.server.native.search-locations set to in the Config Server example?",
+  "facts": [
+   "classpath:/config"
+  ],
+  "doc": "backend/java/spring/spring-cloud-config-server-complete-guide.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "split": "tune",
+  "id": 47
+ },
+ {
+  "type": "B",
+  "question": "Firebase Google login on Android fails with Developer Error code 10. What do I need to add in the Firebase console?",
+  "facts": [
+   "SHA1"
+  ],
+  "doc": "mobile-development/how-to-fix-developer-error-on-android-firebase-login.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 2,
+  "split": "test",
+  "id": 48
+ },
+ {
+  "type": "B",
+  "question": "In which class is the DataSourceTransactionManager bean configured?",
+  "facts": [
+   "AppConfig"
+  ],
+  "doc": "backend/java/spring/using-transaction-with-jdbc-in-spring.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 3,
+  "split": "tune",
+  "id": 49
+ },
+ {
+  "type": "C",
+  "question": "In the Java thread pool sizing benchmark, how many logical cores did the test machine have, and what CPU-bound throughput did pool size 8 reach?",
+  "facts": [
+   "16 logical cores",
+   "15,420"
+  ],
+  "doc": "backend/java-concurrency-04-thread-pool-sizing.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "span_chars": 5904,
+  "split": "test",
+  "id": 50
+ },
+ {
+  "type": "C",
+  "question": "What formula does the thread pool sizing post give for I/O-bound pools, and what throughput did the CPU-bound test reach with a single thread?",
+  "facts": [
+   "wait_time / compute_time",
+   "2,583"
+  ],
+  "doc": "backend/java-concurrency-04-thread-pool-sizing.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "span_chars": 11042,
+  "split": "tune",
+  "id": 51
+ },
+ {
+  "type": "C",
+  "question": "In the fio SSD benchmark, which I/O engine was used and what was the sequential read throughput in MiB/s?",
+  "facts": [
+   "libaio",
+   "6360 MiB/s"
+  ],
+  "doc": "linux/ssd-benchmarking-with-fio-throughput-and-iops.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "span_chars": 12699,
+  "split": "test",
+  "id": 52
+ },
+ {
+  "type": "C",
+  "question": "In the fio SSD benchmark, what does --direct=1 do and how many read IOPS did the mixed 70/30 test reach?",
+  "facts": [
+   "bypass the page cache",
+   "76.6k read"
+  ],
+  "doc": "linux/ssd-benchmarking-with-fio-throughput-and-iops.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "span_chars": 12044,
+  "split": "tune",
+  "id": 53
+ },
+ {
+  "type": "C",
+  "question": "In the LLM memory post, how many parameters does Qwen3-8B have, and how many bytes per element does the calculator assume for a q8_0 KV cache?",
+  "facts": [
+   "8.19 B parameters",
+   "34 / 32"
+  ],
+  "doc": "ai-development/llm-memory-requirements-formula-measured.md",
+  "facts_in_doc": true,
+  "n_docs_with_all_facts": 1,
+  "span_chars": 11098,
+  "split": "tune",
+  "id": 54
+ },
+ {
+  "type": "D",
+  "question": "How do I configure Redis Sentinel for automatic failover?",
+  "facts": [],
+  "doc": null,
+  "split": "tune",
+  "id": 55
+ },
+ {
+  "type": "D",
+  "question": "How do I use Kafka Streams state stores with changelog topics?",
+  "facts": [],
+  "doc": null,
+  "split": "test",
+  "id": 56
+ },
+ {
+  "type": "D",
+  "question": "How do I set up rate limiting in Spring Cloud Gateway?",
+  "facts": [],
+  "doc": null,
+  "split": "test",
+  "id": 57
+ },
+ {
+  "type": "D",
+  "question": "How do I enable TLS for the HTTP layer in Elasticsearch 8?",
+  "facts": [],
+  "doc": null,
+  "split": "test",
+  "id": 58
+ },
+ {
+  "type": "D",
+  "question": "How do I use Kotlin coroutines with Spring WebFlux?",
+  "facts": [],
+  "doc": null,
+  "split": "test",
+  "id": 59
+ },
+ {
+  "type": "D",
+  "question": "What is the default maximum message size in RabbitMQ?",
+  "facts": [],
+  "doc": null,
+  "split": "tune",
+  "id": 60
+ },
+ {
+  "type": "D",
+  "question": "How do I configure Hibernate's second-level cache with Ehcache?",
+  "facts": [],
+  "doc": null,
+  "split": "tune",
+  "id": 61
+ },
+ {
+  "type": "D",
+  "question": "How do I limit requests per IP with limit_req in Nginx?",
+  "facts": [],
+  "doc": null,
+  "split": "tune",
+  "id": 62
+ },
+ {
+  "type": "D",
+  "question": "How do I create a Redis Cluster with cluster-enabled yes?",
+  "facts": [],
+  "doc": null,
+  "split": "tune",
+  "id": 63
+ },
+ {
+  "type": "D",
+  "question": "How do I configure Istio traffic splitting between two versions of a service?",
+  "facts": [],
+  "doc": null,
+  "split": "tune",
+  "id": 64
+ },
+ {
+  "type": "D",
+  "question": "How do I write a Prometheus Alertmanager rule for high JVM heap usage?",
+  "facts": [],
+  "doc": null,
+  "split": "test",
+  "id": 65
+ },
+ {
+  "type": "D",
+  "question": "How do I scale pods with a Kubernetes HorizontalPodAutoscaler on custom metrics?",
+  "facts": [],
+  "doc": null,
+  "split": "tune",
+  "id": 66
+ },
+ {
+  "type": "D",
+  "question": "How do I enable MySQL binary logging for replication?",
+  "facts": [],
+  "doc": null,
+  "split": "test",
+  "id": 67
+ },
+ {
+  "type": "D",
+  "question": "How do I configure Kafka tiered storage?",
+  "facts": [],
+  "doc": null,
+  "split": "test",
+  "id": 68
+ },
+ {
+  "type": "D",
+  "question": "How do I add Micrometer tracing with Zipkin to a Spring Boot app?",
+  "facts": [],
+  "doc": null,
+  "split": "tune",
+  "id": 69
+ }
+]

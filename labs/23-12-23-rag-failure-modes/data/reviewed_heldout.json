@@ -1,0 +1,13 @@
+{
+ "_about": "Hand review of held-out answers (written after reading heldout_results.json). Same rules as reviewed.json. An answer that starts with \"I don't know\" is never counted correct.",
+ "answerable_correct_by_review": {"g0_no_rag": [1017], "g1_dense5_plain": [1018]},
+ "_why_correct": "'256 KB' vs '256KB'; '21 times faster' vs '21x'.",
+ "unanswerable_answered_anyway": {
+   "g0_no_rag": [1020,1021,1022,1023,1024,1025,1026,1027],
+   "g1_dense5_plain": [1020,1022,1024],
+   "g2_dense5_strict": [],
+   "g4_rerank5_plain": [1020,1022,1023,1024,1027],
+   "g5_dense5_soft": []
+ },
+ "_rule": "Counted when the answer contains a how-to (code block or step list written to answer the question, not quoted from the context)."
+}

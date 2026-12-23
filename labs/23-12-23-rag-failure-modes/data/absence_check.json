@@ -1,0 +1,83 @@
+{
+ "main:redis sentinel": {
+  "sentinel": 0
+ },
+ "main:kafka streams state stores": {
+  "state store": 0,
+  "ktable": 0
+ },
+ "main:spring cloud gateway": {
+  "spring cloud gateway": 0,
+  "cloud gateway": 0
+ },
+ "main:elasticsearch tls": {
+  "xpack.security": 0,
+  "http.ssl": 0
+ },
+ "main:kotlin coroutines": {
+  "kotlin": 0,
+  "coroutine": 0
+ },
+ "main:rabbitmq max message size": {
+  "max_message_size": 0,
+  "max message size": 0
+ },
+ "main:hibernate ehcache": {
+  "ehcache": 0,
+  "second-level": 0,
+  "second level": 0
+ },
+ "main:nginx limit_req": {
+  "limit_req": 0,
+  "limit_conn": 0
+ },
+ "main:redis cluster": {
+  "cluster-enabled": 0,
+  "redis cluster": 0
+ },
+ "main:istio": {
+  "istio": 0
+ },
+ "main:alertmanager": {
+  "alertmanager": 0
+ },
+ "main:horizontalpodautoscaler": {
+  "horizontalpodautoscaler": 0
+ },
+ "main:mysql binlog": {
+  "binlog": 0
+ },
+ "main:kafka tiered storage": {
+  "tiered storage": 0
+ },
+ "main:micrometer": {
+  "micrometer": 0
+ },
+ "heldout:spring retry": {
+  "@retryable": 0,
+  "spring retry": 0
+ },
+ "heldout:okta": {
+  "okta": 0
+ },
+ "heldout:dead letter": {
+  "dead letter": 0,
+  "dead-letter": 0
+ },
+ "heldout:argocd": {
+  "argocd": 0,
+  "sync wave": 0
+ },
+ "heldout:ansible": {
+  "ansible": 0
+ },
+ "heldout:rabbitmq shovel": {
+  "shovel": 0
+ },
+ "heldout:nomad": {
+  "nomad": 0
+ },
+ "heldout:xreadgroup": {
+  "xreadgroup": 0
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "_about": "My hand review of every answer the string matcher marked wrong, and of every answer to an unanswerable question. Written after reading the raw answers in generation_results*.json.",
+ "answerable_correct_by_review": {
+   "g0_no_rag":         [15, 16, 27, 48],
+   "g1_dense5_plain":   [15, 53],
+   "g2_dense5_strict":  [15, 53],
+   "g3_rerank5_strict": [15, 46, 53, 54],
+   "g4_rerank5_plain":  [15, 53, 54],
+   "g5_dense5_soft":    [53]
+ },
+ "_why_correct": "String matcher missed a paraphrase: '25%' vs '25% of physical RAM'; 'multi option set to true' vs '{multi: true}'; '96 bits' vs '96-bit nonce'; 'SHA-1 fingerprint' vs 'SHA1'; 'bypasses' vs 'bypass'; 8.19 B stated as '8.19 B'; tok_stranger rejected because its subject is not authorized for this client.",
+ "ambiguous_source": {"ids": [38], "configs": ["g1_dense5_plain", "g2_dense5_strict"],
+   "why": "The source post says the client 'missed the manage-users role' and then says to add 'user-management'. The model repeated the first role. Not counted as correct or wrong."},
+ "unanswerable_answered_anyway": {
+   "_rule": "Counted when the answer contains a how-to (code block or step list) written to answer the question, not just quotes of the context. Every one of these said first that the context did not cover it.",
+   "g0_no_rag":         [55,56,57,58,59,60,61,62,63,64,65,66,67,68,69],
+   "g1_dense5_plain":   [55,56,61,62,63,64,65,66],
+   "g2_dense5_strict":  [],
+   "g3_rerank5_strict": [],
+   "g4_rerank5_plain":  [56,57,62,65,69],
+   "g5_dense5_soft":    []
+ }
+}
