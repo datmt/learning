@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>SSE probe</title>
+<style>body{font:15px system-ui;margin:24px;max-width:980px}h2{margin:.2em 0}.p{border:1px solid #ccd;border-radius:8px;padding:12px;margin:12px 0}
+pre{background:#0b1020;color:#cfe;padding:10px;border-radius:6px;min-height:150px;margin:6px 0;white-space:pre-wrap}.tag{font-size:12px;background:#eef;padding:2px 6px;border-radius:4px}</style>
+<h1>SSE probe</h1>
+<div class="p"><h2>Lambda response streaming <span class="tag">transport: SSE (EventSource)</span></h2><pre id="a">waiting…</pre></div>
+<div class="p"><h2>AppSync Events <span class="tag">transport: WebSocket (subscribe) + HTTP POST (publish)</span></h2><pre id="b">waiting…</pre></div>
+<script>
+const log=(id,m)=>{const e=document.getElementById(id);if(e.textContent==='waiting…')e.textContent='';e.textContent+=`[page ${new Date().toISOString().slice(11,23)}] ${m}\n`};
+const b64u=o=>btoa(JSON.stringify(o)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+fetch('config.json').then(r=>r.json()).then(c=>{
+  // Panel A: Lambda function URL via EventSource
+  const es=new EventSource(c.lambdaUrl);
+  es.addEventListener('tick',e=>log('a','tick '+e.data));
+  es.onerror=()=>{log('a','stream closed/error (expected after event 5)');es.close()};
+  // Panel B: AppSync Events
+  const auth={host:c.appsyncHttp,'x-api-key':c.apiKey};
+  const ws=new WebSocket(`wss://${c.appsyncRealtime}/event/realtime`,['aws-appsync-event-ws','header-'+b64u(auth)]);
+  ws.onopen=()=>{log('b','ws open');ws.send(JSON.stringify({type:'connection_init'}))};
+  ws.onerror=()=>log('b','ws error');
+  ws.onmessage=m=>{const d=JSON.parse(m.data);
+    if(d.type==='connection_ack'){log('b','connection_ack');ws.send(JSON.stringify({type:'subscribe',id:'s1',channel:'/default/probe',authorization:auth}))}
+    else if(d.type==='subscribe_success'){log('b','subscribed; publishing 3 events over HTTP');
+      [1,2,3].forEach(i=>setTimeout(()=>fetch(`https://${c.appsyncHttp}/event`,{method:'POST',headers:{'content-type':'application/json','x-api-key':c.apiKey},body:JSON.stringify({channel:'/default/probe',events:[JSON.stringify({n:i,t:new Date().toISOString()})]})}).then(r=>log('b','publish '+i+' -> HTTP '+r.status)),i*1000))}
+    else if(d.type==='data')log('b','received '+d.event);
+    else if(d.type!=='ka')log('b','msg '+m.data)};
+}).catch(e=>log('a','config error '+e));
+</script>

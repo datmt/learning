@@ -1,0 +1,6 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl.bak
+app/client/config.json
+infra/lambda.zip
