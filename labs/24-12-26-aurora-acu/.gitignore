@@ -1,0 +1,16 @@
+# files run.sh writes next to itself
+state.env
+*.json
+*.tsv
+*.log
+*.err
+*.out
+settings-by-capacity.txt
+load-settings.txt
+load2-*.txt
+pg_settings-*.txt
+pgbench*.txt
+pause-poll.txt
+resume-time.txt
+version.txt
+account.txt
