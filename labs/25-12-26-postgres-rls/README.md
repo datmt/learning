@@ -14,7 +14,7 @@ ONLY="scenarios/01-basics.sh" ./run.sh     # one scenario
 OUT=$PWD/out2 ONLY="scenarios/01-basics.sh scenarios/09-hikari.sh" ./run.sh
 ```
 
-Scenario 09 depends on the table and policy from scenario 01. `08-perf.sh` loads 2,000,000 rows and and `10-followups.sh` take several minutes each (pgbench runs of 6 seconds per cell). Perf numbers are from one shared machine and will differ on yours.
+Scenario 09 depends on the table and policy from scenario 01. `08-perf.sh` loads 2,000,000 rows, and `10-followups.sh` take several minutes each (pgbench runs of 6 seconds per cell). Perf numbers are from one shared machine and will differ on yours.
 
 | Script | What it shows |
 |---|---|
