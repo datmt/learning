@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS accounts, counters, doctors, tasks, bookings;
+CREATE TABLE bookings (id serial PRIMARY KEY, room int NOT NULL, who text NOT NULL);
+CREATE TABLE accounts (id int PRIMARY KEY, balance int NOT NULL);
+INSERT INTO accounts VALUES (1, 100);
+CREATE TABLE counters (id int PRIMARY KEY, n int NOT NULL);
+INSERT INTO counters VALUES (1, 0);
+CREATE TABLE doctors (name text PRIMARY KEY, on_call boolean NOT NULL);
+INSERT INTO doctors VALUES ('alice', true), ('bob', true);
+CREATE TABLE tasks (id serial PRIMARY KEY, project text NOT NULL, done boolean NOT NULL DEFAULT false);
+INSERT INTO tasks (project) VALUES ('p1'), ('p1');
