@@ -1,6 +1,6 @@
 # PostgreSQL isolation levels with Spring Data JPA
 
-Code behind the post https://datmt.com/postgres-transaction-isolation-spring-data/ (path may differ once published).
+Code behind the post https://datmt.com/databases/relational-databases/postgres-transaction-isolation-spring-data/.
 
 Verified on PostgreSQL 18.7 (Docker), Spring Boot 3.5.16, Java 21, one machine. Not tested on other versions or databases.
 
