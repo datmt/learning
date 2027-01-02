@@ -1,0 +1,23 @@
+{
+  "connector.class": "io.confluent.connect.elasticsearch.ElasticsearchSinkConnector",
+  "tasks.max": "1",
+  "topics": "shop.public.products",
+  "connection.url": "http://es:9200",
+  "type.name": "_doc",
+  "key.ignore": "false",
+  "schema.ignore": "true",
+  "behavior.on.null.values": "delete",
+  "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "key.converter.schemas.enable": "false",
+  "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "value.converter.schemas.enable": "false",
+  "transforms": "k",
+  "transforms.k.type": "org.apache.kafka.connect.transforms.ExtractField$Key",
+  "transforms.k.field": "id",
+  "flush.timeout.ms": "10000",
+  "max.retries": "5",
+  "retry.backoff.ms": "1000",
+  "read.timeout.ms": "10000",
+  "linger.ms": "100",
+  "batch.size": "2000"
+}
